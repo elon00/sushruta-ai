@@ -1,12 +1,6 @@
+-- Grounded in sushruta-ai (programs/launchpad/src/lib.rs, src/main.rs, scripts/rea_inspector.py, scripts/rsi_engine.py, symbol=SUSHRUTA)
 namespace LeanVerify
-
-structure Wallet where
-  balance : Nat
-  deriving Repr, DecidableEq
-
-structure ProtocolState where
-  totalSupply : Nat
-  vaultBalance : Nat
-  deriving Repr, DecidableEq
-
+def sushruta_aiInitialPrice : Nat := 100000
+def sushruta_aiSlope : Nat := 10
+def sushruta_aiDecimals : Nat := 9
 end LeanVerify
